@@ -133,6 +133,25 @@
     </div>
 
     <div class="entries">
+        <article class="entry" style="--c:var(--prac)">
+            <div class="meta">
+                <time datetime="2026-12">Dec 2026</time>
+                <span class="area">Bluetooth, audio</span>
+                <p class="access">Open to everyone<small>runs in your browser, no API calls</small></p>
+            </div>
+            <div class="story">
+                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><a href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener">SP621E LED Sync</a></h2>
+                <p class="line">A free controller for the Bluetooth LED strip behind my monitor, with screen sync and music sync.</p>
+                <p>I worked out its Bluetooth commands and wrote my own app for it. Screen sync picks the main color on screen the way commercial ambient-light apps do, skipping black bars and small specks of UI. Music sync tracks the beat of whatever the computer is playing: it pulses on the beat, changes color on each bar and flashes on drops. It's a desktop app for Windows, macOS and Linux, and a web page that talks to the strip straight from Chrome or Edge with nothing to install.</p>
+                <p class="note"><b>The part I care about:</b> the first version lagged seconds behind the music. It sent about 60 colors a second, and Windows only got 9 a second through to the strip, so the rest queued up. I measured the link, asked Windows for a faster connection (about 46 a second), and now the app paces its writes and always sends the newest color next.</p>
+                <p class="stack"><b>Built with</b> Python, NumPy, bleak, tkinter, JavaScript, Web Bluetooth, Web Audio, GitHub Actions. Tested on Windows 11 with a real strip; the macOS and Linux builds pass CI but haven't met a strip yet. The controller sets the whole strip to one color, so there are no per-LED zones. Open source.</p>
+                <div class="go">
+                    <a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener">Open the web app</a>
+                    <a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/sp621e-led-sync" target="_blank" rel="noopener">Read the code</a>
+                </div>
+            </div>
+        </article>
+
         <article class="entry" style="--c:var(--genai)">
             <div class="meta">
                 <time datetime="2026-11">Nov 2026</time>
