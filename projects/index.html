@@ -60,8 +60,7 @@
       .story > .shot { margin: 1.3rem 0 1.4rem; }
       .stack b { color: var(--ink); font-weight: 600; }
       .story h2 { display: flex; align-items: center; gap: .7rem; }
-      .ico { flex: none; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 12px; color: var(--c); background: color-mix(in srgb, var(--c) 13%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 28%, transparent); }
-      .ico svg { width: 1.4rem; height: 1.4rem; }
+      .ico { flex: none; width: 2.75rem; height: 2.75rem; }
       .go { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.3rem; }
       .go .btn-solid { background: var(--c); border-color: var(--c); color: var(--bg); }
       .go .btn-line { border-color: color-mix(in srgb, var(--c) 55%, var(--line)); }
@@ -77,7 +76,7 @@
       .shot img { display: block; width: 100%; height: auto; }
       .shot:hover { transform: translateY(-4px); border-color: var(--c); box-shadow: 0 24px 40px -26px var(--c); }
       .more h3 { font-size: 1.25rem; display: flex; align-items: center; gap: .55rem; }
-      .more h3::before { content: ""; flex: none; width: .7rem; height: .7rem; border-radius: 2px; background: var(--c); }
+      .ico-sm { flex: none; width: 1.9rem; height: 1.9rem; }
       .more li p { color: var(--ink-2); margin: .55rem 0 0; }
       .more .stack { font-size: .88rem; }
 
@@ -155,7 +154,7 @@
                 <p class="access">Sign-in needed<small>calls Claude or Grok</small></p>
             </div>
             <div class="story">
-                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h4l1.5 2.5h5L16 13h4"/><path d="M5.5 6h13L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-5z"/></svg></span><a href="https://leaddesk.saakura.dev" target="_blank" rel="noopener">LeadDesk AI</a></h2>
+                <h2><img class="ico" src="/assets/icons/leaddesk.svg" alt="" width="44" height="44"><a href="https://leaddesk.saakura.dev" target="_blank" rel="noopener">LeadDesk AI</a></h2>
                 <p class="line">An AI support desk that sorts tickets, drafts replies and updates your CRM. Loaded with demo data.</p>
                 <a class="shot" href="https://leaddesk.saakura.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/leaddesk.webp" alt="" width="1440" height="900" decoding="async"></a>
                 <p>Built around an agency that sells leads to insurance agents. They write in all day with the same few complaints: a lead was junk, a lead was sold twice, add a state to my campaign, cancel my account. LeadDesk reads each ticket, works out what it is and how upset the client is, sends it to the right team, drafts a reply for a person to approve, and puts an item on a Monday.com board. On my Go High Level test account it also tags the contact, leaves a note, and sends the approved reply by email. A second tab turns a call transcript into a summary and action items on Monday.</p>
@@ -175,7 +174,7 @@
                 <p class="access">Sign-in needed<small>calls Claude or Grok</small></p>
             </div>
             <div class="story">
-                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2"/></svg></span><a href="https://callsight.saakura.dev" target="_blank" rel="noopener">CallSight</a></h2>
+                <h2><img class="ico" src="/assets/icons/callsight.svg" alt="" width="44" height="44"><a href="https://callsight.saakura.dev" target="_blank" rel="noopener">CallSight</a></h2>
                 <p class="line">Turns a recorded client call into a checked summary, alerts and follow-ups. Loaded with demo calls.</p>
                 <a class="shot" href="https://callsight.saakura.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/callsight.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>Upload a recording or paste a transcript. Whisper turns the speech into text on my own server, PII Shield masks names, phone numbers and card numbers, and then Claude or Grok writes a summary, a churn risk, upsell signals and follow-ups. Every point has to come with the exact words it's based on, and code checks those words are really in the call before anything raises an alert. You can also ask questions across all the calls, and each answer links back to where it was said.</p>
@@ -195,7 +194,7 @@
                 <p class="access">Sign-in needed<small>calls Claude or Grok</small></p>
             </div>
             <div class="story">
-                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4c-6 0-11 4-12.5 11L6 20"/><path d="M20 4c0 6-4 10.5-10 11.5"/><path d="M11 10h4"/></svg></span><a href="https://quillshift.saakura.dev" target="_blank" rel="noopener">QuillShift</a></h2>
+                <h2><img class="ico" src="/assets/icons/quillshift.svg" alt="" width="44" height="44"><a href="https://quillshift.saakura.dev" target="_blank" rel="noopener">QuillShift</a></h2>
                 <p class="line">Ask your own documents a question, and watch how it finds the answer.</p>
                 <a class="shot" href="https://quillshift.saakura.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/quillshift.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>Drop in PDFs or Word files and ask away. While it works you see every step: what it searched, which passages matched and how closely, a short summary of the model&#39;s thinking, then the answer with numbered citations you can click. You pick the model (Claude Haiku, Sonnet or Opus, or Grok) and can let Claude search the web when your files are not enough. Each answer shows what it cost: about half a cent on Sonnet.</p>
@@ -217,7 +216,7 @@
                 <p class="access">Open to everyone<small>runs on CPU, no API calls</small></p>
             </div>
             <div class="story">
-                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><a href="https://pii-shield.saakura.dev" target="_blank" rel="noopener">PII Shield</a></h2>
+                <h2><img class="ico" src="/assets/icons/pii-shield.svg" alt="" width="44" height="44"><a href="https://pii-shield.saakura.dev" target="_blank" rel="noopener">PII Shield</a></h2>
                 <p class="line">Strips <strong>35+</strong> kinds of personal data out of text before it reaches an LLM.</p>
                 <a class="shot" href="https://pii-shield.saakura.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/pii-shield.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>Paste in a support ticket or a chat log and it comes back with names, street addresses, Social Security numbers, card and bank numbers, emails and phone numbers replaced by labels like [NAME] and [SSN]. It's a Python library first, with a small FastAPI service and web page on top. Nothing you paste is stored.</p>
@@ -236,7 +235,7 @@
                 <p class="access">Open to everyone<small>runs in your browser, no API calls</small></p>
             </div>
             <div class="story">
-                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><a href="https://convertmyfile.one" target="_blank" rel="noopener">ConvertMyFile.One</a></h2>
+                <h2><img class="ico" src="/assets/icons/convertmyfile.svg" alt="" width="44" height="44"><a href="https://convertmyfile.one" target="_blank" rel="noopener">ConvertMyFile.One</a></h2>
                 <p class="line"><strong>201</strong> tools to convert, compress and merge images, PDFs, data and audio.</p>
                 <a class="shot" href="https://convertmyfile.one" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/convertmyfile.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>Every conversion runs inside your browser, so your files are never uploaded. The page's security policy enforces that, so it isn't just a promise.</p>
@@ -254,7 +253,7 @@
                 <p class="access">Open to everyone<small>runs in your browser, no API calls</small></p>
             </div>
             <div class="story">
-                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><a href="https://led-sync.saakura.dev/" target="_blank" rel="noopener">SP621E LED Sync</a></h2>
+                <h2><img class="ico" src="/assets/icons/led-sync.svg" alt="" width="44" height="44"><a href="https://led-sync.saakura.dev/" target="_blank" rel="noopener">SP621E LED Sync</a></h2>
                 <p class="line">A free controller for the Bluetooth LED strip behind my monitor, with screen sync and music sync.</p>
                 <a class="shot" href="https://led-sync.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/sp621e-led-sync.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>I worked out its Bluetooth commands and wrote my own app for it. Screen sync picks the main color on screen the way commercial ambient-light apps do, skipping black bars and small specks of UI. Music sync tracks the beat of whatever the computer is playing: it pulses on the beat, changes color on each bar and flashes on drops. It's a desktop app for Windows, macOS and Linux, and a web page that talks to the strip straight from Chrome or Edge with nothing to install.</p>
@@ -274,7 +273,7 @@
         <ul>
             <li id="change-impact-map" style="--c:var(--dev)">
                 <a class="shot" href="https://change-impact-map.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/change-impact-map.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
-                <h3>Code change impact map</h3>
+                <h3><img class="ico-sm" src="/assets/icons/change-impact-map.svg" alt="" width="30" height="30">Code change impact map</h3>
                 <p>Describe a code change in plain words. It lists the files you would end up touching, how serious each one is and why, and draws the route on a metro-style map you can click through.</p>
                 <p>It learns from the project's own history: files that changed together before tend to change together again. The demo knows Flask, a well-known open source project.</p>
                 <p class="stack"><b>Built with</b> Python, Git history, JavaScript, Cytoscape.js.</p>
@@ -282,7 +281,7 @@
             </li>
             <li id="guide-finder" style="--c:var(--ml)">
                 <a class="shot" href="https://guide-finder.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/guide-finder.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
-                <h3>Search that finds the right guide</h3>
+                <h3><img class="ico-sm" src="/assets/icons/guide-finder.svg" alt="" width="30" height="30">Search that finds the right guide</h3>
                 <p>Describe a problem the way a user would and get the help guide that solves it, pulled up like a card from a drawer and marked as something they can do themselves or something IT has to do.</p>
                 <p>It searches by meaning, and says so when no guide fits. The language model runs in your browser, so nothing you type is sent anywhere.</p>
                 <p class="stack"><b>Built with</b> Sentence embeddings, Transformers.js, JavaScript, Python.</p>
@@ -290,7 +289,7 @@
             </li>
             <li id="overnight-coding-team" style="--c:var(--genai)">
                 <a class="shot" href="https://overnight-coding-team.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/overnight-coding-team.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
-                <h3>An AI factory that codes overnight</h3>
+                <h3><img class="ico-sm" src="/assets/icons/overnight-coding-team.svg" alt="" width="30" height="30">An AI factory that codes overnight</h3>
                 <p>A boss agent plans, reviews and ships while up to eight worker agents write features side by side, each in its own copy of the project.</p>
                 <p>No change gets through on trust: tests run again independently and a different model reviews the diff. It restarts itself after crashes and usage limits. The demo plays one made-up night: watch the tasks travel from the queue to the workers, the checks and the finished app. It also teaches you to build your own, with the right model behind each agent.</p>
                 <p class="stack"><b>Built with</b> Claude Code, Cursor CLI, Bash, Python, Docker, Git worktrees, systemd, Playwright.</p>
@@ -298,7 +297,7 @@
             </li>
             <li id="esp32-cam" style="--c:var(--rpa)">
                 <a class="shot" href="https://esp32-cam.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/esp32-s3-cam-streaming.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
-                <h3>Wi-Fi camera with nothing to code</h3>
+                <h3><img class="ico-sm" src="/assets/icons/esp32-cam.svg" alt="" width="30" height="30">Wi-Fi camera with nothing to code</h3>
                 <p>Turns a small ESP32 camera board into a network camera: live video in the browser, photos, recording, and Wi-Fi setup from your phone. You install it from the demo page, over USB.</p>
                 <p>Video first ran at 1 to 5 pictures a second. I measured the link, found the camera clock was disturbing the Wi-Fi, and got it to 10 to 15.</p>
                 <p class="stack"><b>Built with</b> C++, Arduino, JavaScript, Python.</p>
@@ -306,7 +305,7 @@
             </li>
             <li id="tap-a-muscle" style="--c:var(--ent)">
                 <a class="shot" href="https://tap-a-muscle.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/tap-a-muscle.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
-                <h3>Tap-a-muscle workout app</h3>
+                <h3><img class="ico-sm" src="/assets/icons/tap-a-muscle.svg" alt="" width="30" height="30">Tap-a-muscle workout app</h3>
                 <p>Tap a muscle on a body map to see exercises for it, build a routine and log your sets. 873 exercises, and no account needed.</p>
                 <p>One codebase for Android, iOS and the web, with your data kept on your own device.</p>
                 <p class="stack"><b>Built with</b> React Native, Expo, TypeScript, SQLite, Zustand, Jest.</p>
@@ -314,7 +313,7 @@
             </li>
             <li id="pdf-tamper-check" style="--c:var(--prac)">
                 <a class="shot" href="https://pdf-tamper-check.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/pdf-tamper-check.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
-                <h3>PDF tamper check</h3>
+                <h3><img class="ico-sm" src="/assets/icons/pdf-tamper-check.svg" alt="" width="30" height="30">PDF tamper check</h3>
                 <p>Give it an original PDF and a suspect copy and it reports the signs of editing: changed bytes, dates, fonts, text and pixels. Slide between the two versions to see the difference.</p>
                 <p>If the file still holds an earlier version of itself, it recovers that too. The files stay in your browser.</p>
                 <p class="stack"><b>Built with</b> Python, PyMuPDF, Pillow, Pyodide.</p>
