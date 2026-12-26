@@ -57,6 +57,7 @@
       .note { border-left: 3px solid var(--c); padding: .1rem 0 .1rem 1rem; font-size: .95rem; }
       .note b { color: var(--ink); }
       .story .stack { font-size: .88rem; margin: 1rem 0 0; }
+      .story > .shot { margin: 1.3rem 0 1.4rem; }
       .stack b { color: var(--ink); font-weight: 600; }
       .story h2 { display: flex; align-items: center; gap: .7rem; }
       .ico { flex: none; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 12px; color: var(--c); background: color-mix(in srgb, var(--c) 13%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 28%, transparent); }
@@ -147,7 +148,7 @@
     </div>
 
     <div class="entries">
-        <article class="entry" style="--c:var(--genai)">
+        <article class="entry" id="leaddesk" style="--c:var(--genai)">
             <div class="meta">
                 <time datetime="2026-11">Nov 2026</time>
                 <span class="area">GenAI, agents</span>
@@ -156,9 +157,10 @@
             <div class="story">
                 <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h4l1.5 2.5h5L16 13h4"/><path d="M5.5 6h13L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-5z"/></svg></span><a href="https://leaddesk.saakura.dev" target="_blank" rel="noopener">LeadDesk AI</a></h2>
                 <p class="line">An AI support desk that sorts tickets, drafts replies and updates your CRM. Loaded with demo data.</p>
+                <a class="shot" href="https://leaddesk.saakura.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/leaddesk.webp" alt="" width="1440" height="900" decoding="async"></a>
                 <p>Built around an agency that sells leads to insurance agents. They write in all day with the same few complaints: a lead was junk, a lead was sold twice, add a state to my campaign, cancel my account. LeadDesk reads each ticket, works out what it is and how upset the client is, sends it to the right team, drafts a reply for a person to approve, and puts an item on a Monday.com board. On my Go High Level test account it also tags the contact, leaves a note, and sends the approved reply by email. A second tab turns a call transcript into a summary and action items on Monday.</p>
                 <p class="note"><b>The part I care about:</b> the model never decides whether a client gets a free replacement lead. That check runs in plain code against the lead record, because a wrong yes gives leads away and a wrong no loses the client.</p>
-                <p class="stack"><b>Built with</b> Python, FastAPI, React, TypeScript, Tailwind, SQLite, scikit-learn, the Claude and Grok APIs, Monday.com GraphQL, the Go High Level API. It sent 106 of 106 labelled test tickets to the right queue, and 127 automated tests run on every change. Code available on request.</p>
+                <p class="stack"><b>Built with</b> Python, FastAPI, React, TypeScript, Tailwind, SQLite, scikit-learn, the Claude and Grok APIs, Monday.com GraphQL, the Go High Level API. It sent 106 of 106 labelled test tickets to the right queue, and 128 automated tests run on every change. Code available on request.</p>
                 <div class="go">
                     <a class="btn btn-small btn-solid" href="https://leaddesk.saakura.dev" target="_blank" rel="noopener">Open LeadDesk</a>
                     <a class="btn btn-small btn-line" href="mailto:harshit1chaurasia@outlook.com?subject=Login%20for%20LeadDesk%20AI&amp;body=Hi%20Harshit%2C%0A%0AI%27m%20%5Byour%20name%5D%2C%20%5Byour%20role%5D%20at%20%5Bcompany%5D.%20I%20saw%20your%20live%20apps%20page%20and%20would%20like%20to%20try%20LeadDesk%20AI.%0A%0AI%27m%20mainly%20curious%20about%20%5Bwhat%20you%20want%20to%20look%20at%5D.%0A%0AThanks%2C%0A%5Byour%20name%5D">Ask for a login</a>
@@ -166,7 +168,7 @@
             </div>
         </article>
 
-        <article class="entry" style="--c:var(--cloud)">
+        <article class="entry" id="callsight" style="--c:var(--cloud)">
             <div class="meta">
                 <time datetime="2026-06">Jun 2026</time>
                 <span class="area">GenAI, speech</span>
@@ -175,6 +177,7 @@
             <div class="story">
                 <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2"/></svg></span><a href="https://callsight.saakura.dev" target="_blank" rel="noopener">CallSight</a></h2>
                 <p class="line">Turns a recorded client call into a checked summary, alerts and follow-ups. Loaded with demo calls.</p>
+                <a class="shot" href="https://callsight.saakura.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/callsight.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>Upload a recording or paste a transcript. Whisper turns the speech into text on my own server, PII Shield masks names, phone numbers and card numbers, and then Claude or Grok writes a summary, a churn risk, upsell signals and follow-ups. Every point has to come with the exact words it's based on, and code checks those words are really in the call before anything raises an alert. You can also ask questions across all the calls, and each answer links back to where it was said.</p>
                 <p class="note"><b>What testing caught:</b> on my 20 test calls, Grok obeyed a line hidden in one transcript telling it to score a cancelling client at 0%, and every quote it gave was real. So now a rule in plain code flags any low score on a call that mentions cancelling.</p>
                 <p class="stack"><b>Built with</b> Python, FastAPI, faster-whisper, PII Shield, the Claude and Grok APIs, fastembed, SQLite, Monday.com GraphQL. On the 20-call eval, Claude put churn risk in the right range 20 times out of 20, speech-to-text missed 3.6% of words, and none of the personal details read out on the test call reached the model. Code available on request.</p>
@@ -185,7 +188,7 @@
             </div>
         </article>
 
-        <article class="entry" style="--c:var(--dev)">
+        <article class="entry" id="quillshift" style="--c:var(--dev)">
             <div class="meta">
                 <time datetime="2026-03">Mar 2026</time>
                 <span class="area">GenAI, RAG</span>
@@ -193,10 +196,12 @@
             </div>
             <div class="story">
                 <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4c-6 0-11 4-12.5 11L6 20"/><path d="M20 4c0 6-4 10.5-10 11.5"/><path d="M11 10h4"/></svg></span><a href="https://quillshift.saakura.dev" target="_blank" rel="noopener">QuillShift</a></h2>
-                <p class="line">Upload a few documents, then ask them questions.</p>
-                <p>Drop in PDFs or Word files and chat with them. Answers stream in as they're written, and it suggests a few follow-up questions after each one. Every visitor gets their own index, so nobody can see anyone else's documents.</p>
-                <p class="note"><b>Private by default:</b> your documents are indexed in memory and gone after two hours. For your business I would connect the same chat to a permanent store and your own sign-in.</p>
-                <p class="stack"><b>Built with</b> Python, FastAPI, LangChain, FAISS, fastembed, the Claude and Grok APIs, Docker. Open source.</p>
+                <p class="line">Ask your own documents a question, and watch how it finds the answer.</p>
+                <a class="shot" href="https://quillshift.saakura.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/quillshift.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
+                <p>Drop in PDFs or Word files and ask away. While it works you see every step: what it searched, which passages matched and how closely, a short summary of the model&#39;s thinking, then the answer with numbered citations you can click. You pick the model (Claude Haiku, Sonnet or Opus, or Grok) and can let Claude search the web when your files are not enough. Each answer shows what it cost: about half a cent on Sonnet.</p>
+                <p class="note"><b>The part I care about:</b> code, not the model, checks every quote against your files word for word and says so under the quote. Search mixes meaning and exact keywords: on my 26 test questions, the passage with the answer was among the six it reads 25 times, up from 23 with meaning alone.</p>
+                <p>Every visitor gets their own index. Uploads go through PII Shield first, stay in memory and are gone after two hours.</p>
+                <p class="stack"><b>Built with</b> Python, FastAPI, the Claude API through the Anthropic SDK, the Grok API, LangChain, FAISS plus BM25 keyword search, fastembed, PII Shield, Docker. Open source.</p>
                 <div class="go">
                     <a class="btn btn-small btn-solid" href="https://quillshift.saakura.dev" target="_blank" rel="noopener">Open QuillShift</a>
                     <a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/My-Own-RAG-Bot" target="_blank" rel="noopener">Read the code</a>
@@ -205,7 +210,7 @@
             </div>
         </article>
 
-        <article class="entry" style="--c:var(--ml)">
+        <article class="entry" id="pii-shield" style="--c:var(--ml)">
             <div class="meta">
                 <time datetime="2026-01">Jan 2026</time>
                 <span class="area">ML, privacy</span>
@@ -214,8 +219,9 @@
             <div class="story">
                 <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><a href="https://pii-shield.saakura.dev" target="_blank" rel="noopener">PII Shield</a></h2>
                 <p class="line">Strips <strong>35+</strong> kinds of personal data out of text before it reaches an LLM.</p>
+                <a class="shot" href="https://pii-shield.saakura.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/pii-shield.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>Paste in a support ticket or a chat log and it comes back with names, street addresses, Social Security numbers, card and bank numbers, emails and phone numbers replaced by labels like [NAME] and [SSN]. It's a Python library first, with a small FastAPI service and web page on top. Nothing you paste is stored.</p>
-                <p class="note"><b>Fast or thorough:</b> this hosted version uses pattern rules and handles a sentence in about 2&nbsp;ms on a single CPU. Switch on the spaCy mode in the library and it catches more names.</p>
+                <p class="note"><b>Fast or thorough:</b> by default it also runs a spaCy model that finds names, and masks the sample bank letter in about 17&nbsp;ms on a single CPU. Fast Mode skips that model: 3&nbsp;ms, but it missed the name.</p>
                 <p class="stack"><b>Built with</b> Python, spaCy, regex and dictionary rules, FastAPI, Docker. Open source.</p>
                 <div class="go">
                     <a class="btn btn-small btn-solid" href="https://pii-shield.saakura.dev" target="_blank" rel="noopener">Try PII Shield</a>
@@ -224,7 +230,7 @@
             </div>
         </article>
 
-        <article class="entry" style="--c:var(--rpa)">
+        <article class="entry" id="convertmyfile" style="--c:var(--rpa)">
             <div class="meta">
                 <span class="area">Web, privacy</span>
                 <p class="access">Open to everyone<small>runs in your browser, no API calls</small></p>
@@ -232,6 +238,7 @@
             <div class="story">
                 <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><a href="https://convertmyfile.one" target="_blank" rel="noopener">ConvertMyFile.One</a></h2>
                 <p class="line"><strong>201</strong> tools to convert, compress and merge images, PDFs, data and audio.</p>
+                <a class="shot" href="https://convertmyfile.one" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/convertmyfile.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>Every conversion runs inside your browser, so your files are never uploaded. The page's security policy enforces that, so it isn't just a promise.</p>
                 <p class="stack"><b>Built with</b> JavaScript, WebAssembly, a static site generator in Python, Cloudflare.</p>
                 <div class="go">
@@ -240,7 +247,7 @@
             </div>
         </article>
 
-        <article class="entry" style="--c:var(--prac)">
+        <article class="entry" id="led-sync" style="--c:var(--prac)">
             <div class="meta">
                 <time datetime="2026-12">Dec 2026</time>
                 <span class="area">Bluetooth, audio</span>
@@ -249,6 +256,7 @@
             <div class="story">
                 <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><a href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener">SP621E LED Sync</a></h2>
                 <p class="line">A free controller for the Bluetooth LED strip behind my monitor, with screen sync and music sync.</p>
+                <a class="shot" href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/sp621e-led-sync.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>I worked out its Bluetooth commands and wrote my own app for it. Screen sync picks the main color on screen the way commercial ambient-light apps do, skipping black bars and small specks of UI. Music sync tracks the beat of whatever the computer is playing: it pulses on the beat, changes color on each bar and flashes on drops. It's a desktop app for Windows, macOS and Linux, and a web page that talks to the strip straight from Chrome or Edge with nothing to install.</p>
                 <p class="note"><b>The part I care about:</b> the first version lagged seconds behind the music. It sent about 60 colors a second, and Windows only got 9 a second through to the strip, so the rest queued up. I measured the link, asked Windows for a faster connection (about 46 a second), and now the app paces its writes and always sends the newest color next.</p>
                 <p class="stack"><b>Built with</b> Python, NumPy, bleak, tkinter, JavaScript, Web Bluetooth, Web Audio, GitHub Actions. Tested on Windows 11 with a real strip; macOS and Linux builds pass CI. Open source.</p>
