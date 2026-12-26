@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Side projects - Harshit Chaurasia</title>
-    <meta name="description" content="Side projects by Harshit Chaurasia: an AI support desk, PII redaction for LLM prompts, and chat over your own documents. Plus the RPA and ML work from his day job.">
+    <title>Live apps - Harshit Chaurasia</title>
+    <meta name="description" content="Working apps by Harshit Chaurasia that you can try: an AI support desk, call summaries, chat over your own documents, PII redaction and 201 file tools.">
     <link rel="canonical" href="https://harshit.saakura.dev/projects">
-    <meta property="og:title" content="Side projects - Harshit Chaurasia">
-    <meta property="og:description" content="An AI support desk, PII redaction for LLM prompts, and chat over your own documents.">
+    <meta property="og:title" content="Live apps - Harshit Chaurasia">
+    <meta property="og:description" content="An AI support desk, call summaries, chat over your own documents and PII redaction. Try them yourself.">
     <meta property="og:image" content="https://harshit.saakura.dev/og-card.png">
     <meta name="theme-color" content="#fafafd">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2316163a'/%3E%3Ctext x='50' y='64' text-anchor='middle' font-family='sans-serif' font-size='44' font-weight='800' fill='%23fff'%3EHC%3C/text%3E%3C/svg%3E">
@@ -59,7 +59,6 @@
       .story .stack { font-size: .88rem; margin: 1rem 0 0; }
       .stack b { color: var(--ink); font-weight: 600; }
       .story h2 { display: flex; align-items: center; gap: .7rem; }
-      .story h2 .wip { font-size: .45em; font-weight: 500; letter-spacing: 0; color: var(--ink-2); }
       .ico { flex: none; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 12px; color: var(--c); background: color-mix(in srgb, var(--c) 13%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 28%, transparent); }
       .ico svg { width: 1.4rem; height: 1.4rem; }
       .go { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.3rem; }
@@ -82,7 +81,7 @@
       .letter-head button { font: inherit; font-weight: 600; color: var(--ink); background: none; border: 1px solid var(--line); border-radius: 999px; padding: .35rem .9rem; cursor: pointer; white-space: nowrap; }
       .letter-head button:hover { border-color: var(--ink); }
 
-      /* day job: plain lists, details live on the main page */
+      /* enterprise work: plain lists, details live on the main page */
       .day { margin-top: clamp(3.5rem, 8vw, 5rem); }
       .day > p { color: var(--ink-2); margin: .6rem 0 1.6rem; max-width: 40rem; }
       .day > p a { color: var(--ink); font-weight: 600; }
@@ -107,8 +106,9 @@
     <div class="wrap topbar-inner">
         <a href="/" class="brand">Harshit Chaurasia</a>
         <nav class="topnav" aria-label="Primary">
+            <a href="/#services">Services</a>
             <a href="/#work">Work</a>
-            <a href="/projects/" aria-current="page">Projects</a>
+            <a href="/projects/" aria-current="page">Live apps</a>
             <a href="/#experience">Experience</a>
             <a href="/#contact">Contact</a>
         </nav>
@@ -122,10 +122,10 @@
 
 <main class="page">
     <section class="intro">
-        <h1>Side projects</h1>
+        <h1>Live apps</h1>
         <div>
-            <p>I spent five years building RPA and ML systems at TCS. These are the things I build on my own time, end to end: my code, my servers, and my bill for the API calls.</p>
-            <p>That last part is why three of them ask you to sign in. Ask, and I'll send you a login.</p>
+            <p>The quickest way to judge my work is to use it. I designed, built and run every app here, from the first line of code to the server.</p>
+            <p>Three of them ask you to sign in, because each request calls a paid AI model. Ask, and I'll send you a login.</p>
         </div>
     </section>
     <div class="bar" aria-hidden="true">
@@ -133,25 +133,6 @@
     </div>
 
     <div class="entries">
-        <article class="entry" style="--c:var(--prac)">
-            <div class="meta">
-                <time datetime="2026-12">Dec 2026</time>
-                <span class="area">Bluetooth, audio</span>
-                <p class="access">Open to everyone<small>runs in your browser, no API calls</small></p>
-            </div>
-            <div class="story">
-                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><a href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener">SP621E LED Sync</a></h2>
-                <p class="line">A free controller for the Bluetooth LED strip behind my monitor, with screen sync and music sync.</p>
-                <p>I worked out its Bluetooth commands and wrote my own app for it. Screen sync picks the main color on screen the way commercial ambient-light apps do, skipping black bars and small specks of UI. Music sync tracks the beat of whatever the computer is playing: it pulses on the beat, changes color on each bar and flashes on drops. It's a desktop app for Windows, macOS and Linux, and a web page that talks to the strip straight from Chrome or Edge with nothing to install.</p>
-                <p class="note"><b>The part I care about:</b> the first version lagged seconds behind the music. It sent about 60 colors a second, and Windows only got 9 a second through to the strip, so the rest queued up. I measured the link, asked Windows for a faster connection (about 46 a second), and now the app paces its writes and always sends the newest color next.</p>
-                <p class="stack"><b>Built with</b> Python, NumPy, bleak, tkinter, JavaScript, Web Bluetooth, Web Audio, GitHub Actions. Tested on Windows 11 with a real strip; the macOS and Linux builds pass CI but haven't met a strip yet. The controller sets the whole strip to one color, so there are no per-LED zones. Open source.</p>
-                <div class="go">
-                    <a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener">Open the web app</a>
-                    <a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/sp621e-led-sync" target="_blank" rel="noopener">Read the code</a>
-                </div>
-            </div>
-        </article>
-
         <article class="entry" style="--c:var(--genai)">
             <div class="meta">
                 <time datetime="2026-11">Nov 2026</time>
@@ -159,14 +140,14 @@
                 <p class="access">Sign-in needed<small>calls Claude or Grok</small></p>
             </div>
             <div class="story">
-                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h4l1.5 2.5h5L16 13h4"/><path d="M5.5 6h13L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-5z"/></svg></span><a href="https://leaddesk.saakura.dev" target="_blank" rel="noopener">LeadDesk AI</a> <span class="wip">(work in progress)</span></h2>
-                <p class="line">A support desk for an agency that sells leads to insurance agents. The clients, leads and tickets in it are made up.</p>
-                <p>Agents write in all day with the same few complaints: a lead was junk, a lead was sold twice, add a state to my campaign, cancel my account. LeadDesk reads each ticket, works out what it is and how upset the client is, sends it to the right team, drafts a reply for a person to approve, and puts an item on a Monday.com board. On my Go High Level test account it also tags the contact, leaves a note, and sends the approved reply by email. A second tab turns a call transcript into a summary and action items on Monday.</p>
+                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h4l1.5 2.5h5L16 13h4"/><path d="M5.5 6h13L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-5z"/></svg></span><a href="https://leaddesk.saakura.dev" target="_blank" rel="noopener">LeadDesk AI</a></h2>
+                <p class="line">An AI support desk that sorts tickets, drafts replies and updates your CRM. Loaded with demo data.</p>
+                <p>Built around an agency that sells leads to insurance agents. They write in all day with the same few complaints: a lead was junk, a lead was sold twice, add a state to my campaign, cancel my account. LeadDesk reads each ticket, works out what it is and how upset the client is, sends it to the right team, drafts a reply for a person to approve, and puts an item on a Monday.com board. On my Go High Level test account it also tags the contact, leaves a note, and sends the approved reply by email. A second tab turns a call transcript into a summary and action items on Monday.</p>
                 <p class="note"><b>The part I care about:</b> the model never decides whether a client gets a free replacement lead. That check runs in plain code against the lead record, because a wrong yes gives leads away and a wrong no loses the client.</p>
-                <p class="stack"><b>Built with</b> Python, FastAPI, React, TypeScript, Tailwind, SQLite, scikit-learn, the Claude and Grok APIs, Monday.com GraphQL, the Go High Level API. 127 tests, all of them run offline in CI. Code available on request.</p>
+                <p class="stack"><b>Built with</b> Python, FastAPI, React, TypeScript, Tailwind, SQLite, scikit-learn, the Claude and Grok APIs, Monday.com GraphQL, the Go High Level API. It sent 106 of 106 labelled test tickets to the right queue, and 127 automated tests run on every change. Code available on request.</p>
                 <div class="go">
                     <a class="btn btn-small btn-solid" href="https://leaddesk.saakura.dev" target="_blank" rel="noopener">Open LeadDesk</a>
-                    <a class="btn btn-small btn-line" href="mailto:harshit1chaurasia@outlook.com?subject=Login%20for%20LeadDesk%20AI&amp;body=Hi%20Harshit%2C%0A%0AI%27m%20%5Byour%20name%5D%2C%20%5Byour%20role%5D%20at%20%5Bcompany%5D.%20I%20saw%20your%20projects%20page%20and%20would%20like%20to%20try%20LeadDesk%20AI.%0A%0AI%27m%20mainly%20curious%20about%20%5Bwhat%20you%20want%20to%20look%20at%5D.%0A%0AThanks%2C%0A%5Byour%20name%5D">Ask for a login</a>
+                    <a class="btn btn-small btn-line" href="mailto:harshit1chaurasia@outlook.com?subject=Login%20for%20LeadDesk%20AI&amp;body=Hi%20Harshit%2C%0A%0AI%27m%20%5Byour%20name%5D%2C%20%5Byour%20role%5D%20at%20%5Bcompany%5D.%20I%20saw%20your%20live%20apps%20page%20and%20would%20like%20to%20try%20LeadDesk%20AI.%0A%0AI%27m%20mainly%20curious%20about%20%5Bwhat%20you%20want%20to%20look%20at%5D.%0A%0AThanks%2C%0A%5Byour%20name%5D">Ask for a login</a>
                 </div>
             </div>
         </article>
@@ -179,13 +160,13 @@
             </div>
             <div class="story">
                 <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2"/></svg></span><a href="https://callsight.saakura.dev" target="_blank" rel="noopener">CallSight</a></h2>
-                <p class="line">Turns a recorded client call into a checked summary, alerts and follow-ups. The clients and calls in it are made up.</p>
+                <p class="line">Turns a recorded client call into a checked summary, alerts and follow-ups. Loaded with demo calls.</p>
                 <p>Upload a recording or paste a transcript. Whisper turns the speech into text on my own server, PII Shield masks names, phone numbers and card numbers, and then Claude or Grok writes a summary, a churn risk, upsell signals and follow-ups. Every point has to come with the exact words it's based on, and code checks those words are really in the call before anything raises an alert. You can also ask questions across all the calls, and each answer links back to where it was said.</p>
-                <p class="note"><b>Trade-off:</b> a quote that checks out proves the words were said, not that the score is right. On my 20 test calls, Grok obeyed a line hidden in one transcript telling it to score a cancelling client at 0%, and every quote it gave was real. So now a rule in plain code flags any low score on a call that mentions cancelling.</p>
+                <p class="note"><b>What testing caught:</b> on my 20 test calls, Grok obeyed a line hidden in one transcript telling it to score a cancelling client at 0%, and every quote it gave was real. So now a rule in plain code flags any low score on a call that mentions cancelling.</p>
                 <p class="stack"><b>Built with</b> Python, FastAPI, faster-whisper, PII Shield, the Claude and Grok APIs, fastembed, SQLite, Monday.com GraphQL. On the 20-call eval, Claude put churn risk in the right range 20 times out of 20, speech-to-text missed 3.6% of words, and none of the personal details read out on the test call reached the model. Code available on request.</p>
                 <div class="go">
                     <a class="btn btn-small btn-solid" href="https://callsight.saakura.dev" target="_blank" rel="noopener">Open CallSight</a>
-                    <a class="btn btn-small btn-line" href="mailto:harshit1chaurasia@outlook.com?subject=Login%20for%20CallSight&amp;body=Hi%20Harshit%2C%0A%0AI%27m%20%5Byour%20name%5D%2C%20%5Byour%20role%5D%20at%20%5Bcompany%5D.%20I%20saw%20your%20projects%20page%20and%20would%20like%20to%20try%20CallSight.%0A%0AI%27m%20mainly%20curious%20about%20%5Bwhat%20you%20want%20to%20look%20at%5D.%0A%0AThanks%2C%0A%5Byour%20name%5D">Ask for a login</a>
+                    <a class="btn btn-small btn-line" href="mailto:harshit1chaurasia@outlook.com?subject=Login%20for%20CallSight&amp;body=Hi%20Harshit%2C%0A%0AI%27m%20%5Byour%20name%5D%2C%20%5Byour%20role%5D%20at%20%5Bcompany%5D.%20I%20saw%20your%20live%20apps%20page%20and%20would%20like%20to%20try%20CallSight.%0A%0AI%27m%20mainly%20curious%20about%20%5Bwhat%20you%20want%20to%20look%20at%5D.%0A%0AThanks%2C%0A%5Byour%20name%5D">Ask for a login</a>
                 </div>
             </div>
         </article>
@@ -200,12 +181,12 @@
                 <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4c-6 0-11 4-12.5 11L6 20"/><path d="M20 4c0 6-4 10.5-10 11.5"/><path d="M11 10h4"/></svg></span><a href="https://quillshift.saakura.dev" target="_blank" rel="noopener">QuillShift</a></h2>
                 <p class="line">Upload a few documents, then ask them questions.</p>
                 <p>Drop in PDFs or Word files and chat with them. Answers stream in as they're written, and it suggests a few follow-up questions after each one. Every visitor gets their own index, so nobody can see anyone else's documents.</p>
-                <p class="note"><b>Trade-off:</b> the indexes live in memory and expire after two hours. That keeps it simple and cheap to run, but a restart wipes every session. Anything real would need a proper vector store.</p>
+                <p class="note"><b>Private by default:</b> your documents are indexed in memory and gone after two hours. For your business I would connect the same chat to a permanent store and your own sign-in.</p>
                 <p class="stack"><b>Built with</b> Python, FastAPI, LangChain, FAISS, fastembed, the Claude and Grok APIs, Docker. Open source.</p>
                 <div class="go">
                     <a class="btn btn-small btn-solid" href="https://quillshift.saakura.dev" target="_blank" rel="noopener">Open QuillShift</a>
                     <a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/My-Own-RAG-Bot" target="_blank" rel="noopener">Read the code</a>
-                    <a class="btn btn-small btn-line" href="mailto:harshit1chaurasia@outlook.com?subject=Login%20for%20QuillShift&amp;body=Hi%20Harshit%2C%0A%0AI%27m%20%5Byour%20name%5D%2C%20%5Byour%20role%5D%20at%20%5Bcompany%5D.%20I%20saw%20your%20projects%20page%20and%20would%20like%20to%20try%20QuillShift.%0A%0AI%27m%20mainly%20curious%20about%20%5Bwhat%20you%20want%20to%20look%20at%5D.%0A%0AThanks%2C%0A%5Byour%20name%5D">Ask for a login</a>
+                    <a class="btn btn-small btn-line" href="mailto:harshit1chaurasia@outlook.com?subject=Login%20for%20QuillShift&amp;body=Hi%20Harshit%2C%0A%0AI%27m%20%5Byour%20name%5D%2C%20%5Byour%20role%5D%20at%20%5Bcompany%5D.%20I%20saw%20your%20live%20apps%20page%20and%20would%20like%20to%20try%20QuillShift.%0A%0AI%27m%20mainly%20curious%20about%20%5Bwhat%20you%20want%20to%20look%20at%5D.%0A%0AThanks%2C%0A%5Byour%20name%5D">Ask for a login</a>
                 </div>
             </div>
         </article>
@@ -220,11 +201,46 @@
                 <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><a href="https://pii-shield.saakura.dev" target="_blank" rel="noopener">PII Shield</a></h2>
                 <p class="line">Strips <strong>35+</strong> kinds of personal data out of text before it reaches an LLM.</p>
                 <p>Paste in a support ticket or a chat log and it comes back with names, street addresses, Social Security numbers, card and bank numbers, emails and phone numbers replaced by labels like [NAME] and [SSN]. It's a Python library first, with a small FastAPI service and web page on top. Nothing you paste is stored.</p>
-                <p class="note"><b>Trade-off:</b> the hosted version runs the pattern rules only, which handles a sentence in about 2&nbsp;ms on a single CPU. The library also has a spaCy NER mode that catches more names, but it's slower and heavier, so it's off here.</p>
+                <p class="note"><b>Fast or thorough:</b> this hosted version uses pattern rules and handles a sentence in about 2&nbsp;ms on a single CPU. Switch on the spaCy mode in the library and it catches more names.</p>
                 <p class="stack"><b>Built with</b> Python, spaCy, regex and dictionary rules, FastAPI, Docker. Open source.</p>
                 <div class="go">
                     <a class="btn btn-small btn-solid" href="https://pii-shield.saakura.dev" target="_blank" rel="noopener">Try PII Shield</a>
                     <a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/pii-shield" target="_blank" rel="noopener">Read the code</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="entry" style="--c:var(--rpa)">
+            <div class="meta">
+                <span class="area">Web, privacy</span>
+                <p class="access">Open to everyone<small>runs in your browser, no API calls</small></p>
+            </div>
+            <div class="story">
+                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><a href="https://convertmyfile.one" target="_blank" rel="noopener">ConvertMyFile.One</a></h2>
+                <p class="line"><strong>201</strong> tools to convert, compress and merge images, PDFs, data and audio.</p>
+                <p>Every conversion runs inside your browser, so your files are never uploaded. The page's security policy enforces that, so it isn't just a promise.</p>
+                <p class="stack"><b>Built with</b> JavaScript, WebAssembly, a static site generator in Python, Cloudflare.</p>
+                <div class="go">
+                    <a class="btn btn-small btn-solid" href="https://convertmyfile.one" target="_blank" rel="noopener">Open ConvertMyFile</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="entry" style="--c:var(--prac)">
+            <div class="meta">
+                <time datetime="2026-12">Dec 2026</time>
+                <span class="area">Bluetooth, audio</span>
+                <p class="access">Open to everyone<small>runs in your browser, no API calls</small></p>
+            </div>
+            <div class="story">
+                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><a href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener">SP621E LED Sync</a></h2>
+                <p class="line">A free controller for the Bluetooth LED strip behind my monitor, with screen sync and music sync.</p>
+                <p>I worked out its Bluetooth commands and wrote my own app for it. Screen sync picks the main color on screen the way commercial ambient-light apps do, skipping black bars and small specks of UI. Music sync tracks the beat of whatever the computer is playing: it pulses on the beat, changes color on each bar and flashes on drops. It's a desktop app for Windows, macOS and Linux, and a web page that talks to the strip straight from Chrome or Edge with nothing to install.</p>
+                <p class="note"><b>The part I care about:</b> the first version lagged seconds behind the music. It sent about 60 colors a second, and Windows only got 9 a second through to the strip, so the rest queued up. I measured the link, asked Windows for a faster connection (about 46 a second), and now the app paces its writes and always sends the newest color next.</p>
+                <p class="stack"><b>Built with</b> Python, NumPy, bleak, tkinter, JavaScript, Web Bluetooth, Web Audio, GitHub Actions. Tested on Windows 11 with a real strip; macOS and Linux builds pass CI. Open source.</p>
+                <div class="go">
+                    <a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener">Open the web app</a>
+                    <a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/sp621e-led-sync" target="_blank" rel="noopener">Read the code</a>
                 </div>
             </div>
         </article>
@@ -240,7 +256,7 @@
             <div class="letter-head"><span>Subject: Login for CallSight / LeadDesk AI / QuillShift</span><button type="button" id="copyLetter">Copy text</button></div>
             <pre class="letter" id="letter">Hi Harshit,
 
-I'm <span class="ph">[your name]</span>, <span class="ph">[your role]</span> at <span class="ph">[company]</span>. I saw your projects page and would like to try <span class="ph">[CallSight / LeadDesk AI / QuillShift]</span>.
+I'm <span class="ph">[your name]</span>, <span class="ph">[your role]</span> at <span class="ph">[company]</span>. I saw your live apps page and would like to try <span class="ph">[CallSight / LeadDesk AI / QuillShift]</span>.
 
 I'm mainly curious about <span class="ph">[what you want to look at]</span>.
 
@@ -250,8 +266,8 @@ Thanks,
     </section>
 
     <section class="day">
-        <h2>At my day job</h2>
-        <p>Most of my work was enterprise automation and ML at TCS. I can't link to it, but the numbers and stack for each one are on <a href="/#work">the main page</a>.</p>
+        <h2>Enterprise work</h2>
+        <p>Five years of automation and machine learning at Tata Consultancy Services. Those systems are private, but the results and the stack behind each one are on <a href="/#work">the main page</a>.</p>
         <div class="areas">
             <div style="--c:var(--rpa)">
                 <h3>RPA and automation</h3>

@@ -184,9 +184,18 @@
                 };
                 // a closed area's cards can't take focus yet; 'toggle' fires once it has opened
                 if (g.open) go();
-                else { g.addEventListener('toggle', () => go(), { once: true }); g.open = true; }
+                else {
+                    // wait for the unfolding to finish, or the scroll lands short of the card
+                    g.addEventListener('toggle', () => Promise.allSettled(
+                        g.getAnimations({ subtree: true }).map(an => an.finished)).then(() => go()), { once: true });
+                    g.open = true;
+                }
             });
             peek.appendChild(chip);
+            // links elsewhere on the page that point at this card behave like its chip
+            if (card.id) document.querySelectorAll('a[href="#' + card.id + '"]').forEach(a => {
+                a.addEventListener('click', e => { e.preventDefault(); chip.click(); });
+            });
         });
         g.querySelector('summary').appendChild(peek);
         g.addEventListener('toggle', syncGroupsBtn);

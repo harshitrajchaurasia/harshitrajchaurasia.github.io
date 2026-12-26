@@ -1,10 +1,10 @@
 # Harshit Chaurasia - portfolio
 
-Personal portfolio for **Harshit Chaurasia** - Senior RPA Developer & ML Engineer. Hand-written vanilla HTML, CSS, and JavaScript. No build step, no framework, no dependencies.
+Portfolio of **Harshit Chaurasia** - AI Automation Engineer: AI agents, RAG chatbots, Python and UiPath. Hand-written vanilla HTML, CSS, and JavaScript. No build step, no framework, no dependencies.
 
 **Live:** [harshit.saakura.dev](https://harshit.saakura.dev) (primary) - [harshitrajchaurasia.github.io](https://harshitrajchaurasia.github.io) (mirror)
 
-**Side projects:** [harshit.saakura.dev/projects](https://harshit.saakura.dev/projects/) - [PII Shield](https://pii-shield.saakura.dev) ([code](https://github.com/harshitrajchaurasia/pii-shield)), [QuillShift](https://quillshift.saakura.dev) ([code](https://github.com/harshitrajchaurasia/My-Own-RAG-Bot)), [LeadDesk AI](https://leaddesk.saakura.dev), [SP621E LED Sync](https://harshitrajchaurasia.github.io/sp621e-led-sync/) ([code](https://github.com/harshitrajchaurasia/sp621e-led-sync))
+**Live apps:** [harshit.saakura.dev/projects](https://harshit.saakura.dev/projects/) - [PII Shield](https://pii-shield.saakura.dev) ([code](https://github.com/harshitrajchaurasia/pii-shield)), [QuillShift](https://quillshift.saakura.dev) ([code](https://github.com/harshitrajchaurasia/My-Own-RAG-Bot)), [LeadDesk AI](https://leaddesk.saakura.dev), [SP621E LED Sync](https://harshitrajchaurasia.github.io/sp621e-led-sync/) ([code](https://github.com/harshitrajchaurasia/sp621e-led-sync))
 
 ## What this is
 
@@ -16,7 +16,7 @@ Highlights of the build:
 - **Seven category colours** (RPA, ML, GenAI, Cloud, Code, Enterprise, Practice) shared by the hero bar, the skills panel and the project cards.
 - **Light by default, with a dark toggle** via `data-theme`, resolved before first paint.
 - **Projects by area.** RPA, machine learning, GenAI and Google Cloud, each a collapsible `<details>`. A closed area lists its projects as chips with their headline number; a chip opens the area and jumps to the card, and a skill filter opens every area with a match.
-- **Recruiter-first hero.** Availability sentence, one line of headline numbers, and a Copy email button.
+- **Client-first home page.** What I can build, how we would work, one line of headline numbers, and an email link that asks for the task, how often it happens and the tools in use.
 - **Case studies** ("How it works") inside the two flagship project cards, plus a live PII Shield demo.
 - **Icons** come from one inline SVG sprite in `index.html`; no icon library.
 - **Phone layout:** section links in the top bar, photo beside the role line, thumb-sized chips.

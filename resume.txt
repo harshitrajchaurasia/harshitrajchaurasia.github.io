@@ -1,54 +1,54 @@
-Harshit Chaurasia
-harshit1chaurasia@outlook.com
-linkedin.com/in/harshit-raj-chaurasia · harshitrajchaurasia.github.io
-PROFESSIONAL SUMMARY
-Senior RPA Developer & ML Engineer with 5+ years at TCS building enterprise RPA, Machine Learning, GenAI and Agentic AI solutions
-on UiPath, Power Automate & GCP. Architected a ticket ML Classifier processing 160K+ monthly tickets at ~96% top-level accuracy and a
-copyrighted UiPath RPA platform with 40+ automations processing 30,000+ monthly transactions at 98% SLA compliance. Led a team
-of junior developers on development, framework design and code reviews.
-TECHNICAL SKILLS
-RPA & Automation: UiPath Studio, REFramework, UiPath Orchestrator, Queues, Exception Handling, UiPath Test Suite, UiPath AI
-Center, UiPath Maestro, Document Understanding, Power Automate Desktop, Cloud Flows, Power Apps, Selenium WebDriver
-AI & ML: Machine Learning, NLP, BERT, Bi-Encoder, Cross-Encoder, Embeddings, Scikit-Learn, Time Series Forecasting, BigQuery ML
-GenAI & Agentic AI: LLMs, Agentic AI, LangGraph, LangChain, RAG, Prompt Engineering, Gemini, OpenAI GPT, Vertex AI
-Cloud & Data: GCP, BigQuery, Dataflow, Dataproc, Cloud Composer, Cloud Run, Azure, Terraform, PySpark, ETL Pipelines, SQL
-Programming & DevOps: Python, PowerShell, VBA, Docker, Linux, Git, GitHub, GitLab, CI/CD, Rundeck
-Enterprise Integration: REST APIs, Microsoft Graph API, Active Directory, Office 365, SharePoint, Outlook
-Practices: Bot Lifecycle Management, SLA Management, Code Review, Process Analysis, Agile
-PROFESSIONAL EXPERIENCE
-TATA CONSULTANCY SERVICES (TCS) · Senior RPA Developer & ML Engineer Lucknow, India | 2021 - Dec 2026
-• Enterprise RPA platform (Copyright 2025): Architected a platform on UiPath Studio, REFramework and UiPath Orchestrator
-(queue-based processing, exception handling, VBA, UiPath Test Suite) for deployment, O365 licensing, ITSM and compliance; 40+
-production bots, 98% SLA compliance, 92% job success rate, 95% less manual effort, 1,000+ hours saved monthly.
-• ML ticket classifier (Copyright 2024): Built an NLP / Machine Learning classifier with BERT (Bi-Encoder + Cross-Encoder
-embeddings) and Scikit-Learn in Python on Google Cloud Run (Docker, Linux, Git/GitHub/GitLab CI/CD, Rundeck); classifies 160K+
-monthly tickets at ~96% top-level accuracy.
-• Agentic AI POC: Built an Agentic AI knowledge-extraction agent over service-desk databases with UiPath Maestro, UiPath AI
-Center, Document Understanding, RAG and OpenAI GPT, proving self-healing ticket resolution.
-• Network cost forecasting: Built time series forecasting models (Python, Scikit-Learn, PySpark) with BigQuery ML
-(ARIMA_PLUS) for link sizing; saved INR 60 lakh (~USD 70K) in FY'24, projected INR 2+ crore (~USD 230K) by FY'26.
-• GenAI Document Extraction: Built LLM pipelines with Gemini on Vertex AI, LangChain, RAG and prompt engineering turning
-unstructured procurement PDFs into normalized inventory records, integrated with enterprise platforms via REST APIs.
-• Compliance Rules Engine: Built a Python + SQL rules engine on Active Directory data with Power Automate Desktop & Cloud
-Flows; raised endpoint compliance from 70% to 95% across 800K+ devices.
-• Cloud Migration: Led 6-month migration of 5TB+ workloads to GCP (BigQuery, Dataflow, Dataproc) using Terraform and PySpark
-ETL pipelines orchestrated by Cloud Composer, with no major disruption.
-• Ticket Routing Automation: Built a Python, Selenium WebDriver and SQL automation routing up to ~3,000 daily tickets to roster-based
-teams, eliminating manual assignment for 200+ engineers.
-• Office 365 License Automation: Automated license provisioning and revocation with Microsoft Graph API, PowerShell, Power
-Apps, Azure, Python, Active Directory, SharePoint and Outlook, improving utilization and governance.
-• Legacy Apps: Piloted 25+ legacy app automations with Python & Selenium after process analysis, founding the RPA practice.
-• RPA Practice Leadership: Owned bot lifecycle management & SLA management; mentored juniors via code review in Agile sprints.
-CERTIFICATIONS
-• UiPath Certified Professional - Automation Developer Professional (12/2025-12/2028) | UiPath Certified Professional -
-Automation Developer Associate (01/2025-01/2028) | UiPath Certified Professional - Agentic Automation Associate
-• Microsoft Certified: Power Automate RPA Developer Associate (PL-500, 01/2026-01/2027) | Microsoft Certified: Azure
-Administrator Associate (AZ‑104, 02/2023-02/2024) | Microsoft Certified: Azure Developer Associate (AZ‑204, 07/2023-07/2024)
-• Google Cloud Certified - Associate Cloud Engineer (04/2023-09/2026)
-HACKATHONS, AWARDS & RECOGNITION
-• TCS AI Hackathon 2025 - 1st Place: Machine Learning pump optimizer for oil & gas pipelines (Python, Scikit-Learn) | 2nd Place:
-Agentic AI IoT energy agent (LangGraph, LangChain, Gemini, OpenAI GPT)
-• 2x TCS Copyright Awards | Runner-up, TCS Engineering Expo | Best Performance Improvement Project 2024 | 4x Star of Month | 2x
-Star of Quarter | 30+ awards
-EDUCATION
-Bachelor of Computer Applications (BCA) - Shri Ramswaroop Memorial University, Lucknow | 2018 - 2021
+Harshit Chaurasia 
+AI Automation Engineer  |  AI Agents, RAG Chatbots, Python, UiPath 
+harshit1chaurasia@outlook.com  ·  harshit.saakura.dev  ·  linkedin.com/in/harshit-raj-chaurasia 
+HOW I CAN HELP 
+I build AI agents, chatbots and automations that take repetitive work off your team: sorting support tickets, summarizing calls, 
+answering questions from your documents and pulling data out of PDFs. I bring 5+ years of enterprise automation at Tata Consultancy 
+Services (TCS), where I grew an RPA practice from zero to 40+ production bots handling 30,000+ transactions a month at 98% SLA 
+compliance. You work directly with the person who designs, builds, tests and hands over your solution. 
+WHAT I CAN BUILD FOR YOU 
+AI agents and chatbots: LLMs, Claude, Grok, GPT, Gemini, Agentic AI, RAG, LangChain, LangGraph, FAISS, Vertex AI, Prompting 
+Business process automation: UiPath Studio, REFramework, UiPath Orchestrator, UiPath Test Suite, AI Center, UiPath Maestro, 
+Document Understanding, Power Automate Desktop, Cloud Flows, Power Apps, Selenium WebDriver, VBA 
+Integrations: REST APIs, GraphQL, Go High Level, Monday, Microsoft Graph API, Office 365, SharePoint, Outlook, Active Directory 
+Machine learning: Machine Learning, NLP, BERT, Embeddings, spaCy, Whisper, Scikit-Learn, Time Series Forecasting, BigQuery ML 
+Web apps, cloud and data: Python, FastAPI, React, TypeScript, JavaScript, SQL, PowerShell, Docker, Linux, Git, CI/CD, GCP, BigQuery, 
+Cloud Run, Dataflow, Dataproc, Cloud Composer, Terraform, PySpark, Azure 
+PRODUCTS I DESIGNED AND BUILT (LIVE, DEMO LOGINS ON REQUEST) 
+•  LeadDesk AI (leaddesk.saakura.dev): reads support tickets, routes them, drafts replies for approval and updates Monday and Go 
+High Level. 106 of 106 labelled test tickets routed correctly with Grok. FastAPI, React, TypeScript, GraphQL. 
+•  CallSight (callsight.saakura.dev): turns client calls into summaries, action items and churn alerts with Whisper and Claude, then 
+sends approved notes to your CRM over REST APIs. Churn risk in the expected range on 20 of 20 test calls. 
+•  QuillShift (quillshift.saakura.dev): RAG chatbot that answers from your PDF and Word files (LangChain, FAISS, embeddings, 
+Docker), with a private index per visitor, a spending cap and automatic failover between LLMs. 
+•  PII Shield (pii-shield.saakura.dev): open source NLP tool (spaCy) that strips 35+ kinds of personal data before text reaches an AI. 
+•  ConvertMyFile.One (convertmyfile.one): 201 file tools in JavaScript that run in the browser, so files are never uploaded. 
+ENTERPRISE RESULTS 
+TATA CONSULTANCY SERVICES (TCS)  ·  Senior RPA Developer & ML Engineer 
+Lucknow, India  |  2021 - Dec 2026 
+•  Enterprise RPA platform (Copyright 2025): 40+ production bots on UiPath Studio, REFramework and UiPath Orchestrator with 
+VBA and UiPath Test Suite: 1,000+ hours saved monthly, 95% less manual effort, 92% job success rate, 98% SLA compliance. 
+•  ML ticket classifier (Copyright 2024): machine learning service (BERT, Scikit-Learn, Python) that sorts 160K+ tickets a month at 
+~96% top-level accuracy, on Cloud Run with Docker, Linux, Git and CI/CD. 
+•  Document extraction: Gemini on Vertex AI and careful prompting turned 85% of 4,700+ PDFs and scans into clean records. 
+•  Network cost forecasting: time series forecasting with BigQuery ML saved ~USD 70K in FY'24, ~USD 230K projected by FY'26. 
+•  Endpoint compliance: rules engine (Active Directory, SQL, Power Automate Desktop, Cloud Flows): 70% to 95% on 800K+ devices. 
+•  Ticket routing: Selenium WebDriver and SQL bot assigns up to ~3,000 tickets a day, freeing 200+ engineers from manual sorting. 
+•  Office 365 licensing: 55,000+ requests in 2 months (Microsoft Graph API, PowerShell, Power Apps, Azure, SharePoint, Outlook). 
+•  Cloud migration: 5TB+ moved to GCP in 6 months (BigQuery, Dataflow, Dataproc, Terraform, PySpark, Cloud Composer). 
+•  Agentic AI service desk (proof of concept): self-resolving tickets with UiPath Maestro, AI Center, Document Understanding, GPT. 
+•  RPA practice, started from zero: piloted 25+ legacy app automations with Python and Selenium, then ran bot lifecycle and SLA 
+management and led junior developers through framework design and code reviews. 
+CERTIFICATIONS 
+•  UiPath Certified Professional - Automation Developer Professional (12/2025-12/2028) | UiPath Certified Professional - 
+Automation Developer Associate (01/2025-01/2028) | UiPath Certified Professional - Agentic Automation Associate 
+•  Microsoft Certified: Power Automate RPA Developer Associate (PL-500, 01/2026-01/2027) | Microsoft Certified: Azure 
+Administrator Associate (AZ‑104, 02/2023-02/2024) | Microsoft Certified: Azure Developer Associate (AZ‑204, 07/2023-07/2024) 
+•  Google Cloud Certified - Associate Cloud Engineer (04/2023-09/2026) 
+AWARDS & RECOGNITION 
+•  TCS AI Hackathon 2025 - 1st Place: Machine Learning pump optimizer for oil & gas pipelines (Python, Scikit-Learn)  |  2nd Place: 
+Agentic AI IoT energy agent (LangGraph, LangChain, Gemini, OpenAI GPT) 
+•  2x TCS Copyright Awards | Runner-up, TCS Engineering Expo | Best Performance Improvement Project 2024 | 4x Star of Month | 2x 
+Star of Quarter | 30+ awards 
+EDUCATION 
+Bachelor of Computer Applications (BCA)  -  Shri Ramswaroop Memorial University, Lucknow  |  2018 - 2021
