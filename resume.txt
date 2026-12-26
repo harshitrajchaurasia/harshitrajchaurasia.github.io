@@ -16,7 +16,7 @@ Programming & DevOps: Python, PowerShell, VBA, Docker, Linux, Git, GitHub, GitLa
 Enterprise Integration: REST APIs, Microsoft Graph API, Active Directory, Office 365, SharePoint, Outlook
 Practices: Bot Lifecycle Management, SLA Management, Code Review, Process Analysis, Agile
 PROFESSIONAL EXPERIENCE
-TATA CONSULTANCY SERVICES (TCS) · Senior RPA Developer & ML Engineer Lucknow, India | 2021 - Present
+TATA CONSULTANCY SERVICES (TCS) · Senior RPA Developer & ML Engineer Lucknow, India | 2021 - Dec 2026
 • Enterprise RPA platform (Copyright 2025): Architected a platform on UiPath Studio, REFramework and UiPath Orchestrator
 (queue-based processing, exception handling, VBA, UiPath Test Suite) for deployment, O365 licensing, ITSM and compliance; 40+
 production bots, 98% SLA compliance, 92% job success rate, 95% less manual effort, 1,000+ hours saved monthly.
@@ -40,11 +40,11 @@ Apps, Azure, Python, Active Directory, SharePoint and Outlook, improving utiliza
 • Legacy Apps: Piloted 25+ legacy app automations with Python & Selenium after process analysis, founding the RPA practice.
 • RPA Practice Leadership: Owned bot lifecycle management & SLA management; mentored juniors via code review in Agile sprints.
 CERTIFICATIONS
-• UiPath Certified Professional - Automation Developer Professional | UiPath Certified Professional - Automation Developer
-Associate | UiPath Certified Professional - Agentic Automation Associate
-• Microsoft Certified: Power Automate RPA Developer Associate (PL-500) | Microsoft Certified: Azure Administrator Associate
-(AZ‑104) | Microsoft Certified: Azure Developer Associate (AZ‑204)
-• Google Cloud Certified - Associate Cloud Engineer
+• UiPath Certified Professional - Automation Developer Professional (12/2025-12/2028) | UiPath Certified Professional -
+Automation Developer Associate (01/2025-01/2028) | UiPath Certified Professional - Agentic Automation Associate
+• Microsoft Certified: Power Automate RPA Developer Associate (PL-500, 01/2026-01/2027) | Microsoft Certified: Azure
+Administrator Associate (AZ‑104, 02/2023-02/2024) | Microsoft Certified: Azure Developer Associate (AZ‑204, 07/2023-07/2024)
+• Google Cloud Certified - Associate Cloud Engineer (04/2023-09/2026)
 HACKATHONS, AWARDS & RECOGNITION
 • TCS AI Hackathon 2025 - 1st Place: Machine Learning pump optimizer for oil & gas pipelines (Python, Scikit-Learn) | 2nd Place:
 Agentic AI IoT energy agent (LangGraph, LangChain, Gemini, OpenAI GPT)
