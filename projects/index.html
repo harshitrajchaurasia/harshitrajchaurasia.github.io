@@ -66,6 +66,17 @@
       .go .btn-line { border-color: color-mix(in srgb, var(--c) 55%, var(--line)); }
       .go .btn-line:hover { background: var(--c); border-color: var(--c); color: var(--bg); }
 
+      /* smaller builds without a public demo */
+      .more { margin-top: clamp(3rem, 7vw, 4.5rem); }
+      .more h2 { font-size: clamp(1.6rem, 3.4vw, 2.1rem); font-weight: 800; letter-spacing: -0.03em; }
+      .more-intro { color: var(--ink-2); margin: .6rem 0 0; }
+      .more ul { list-style: none; margin: 1.6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 0 3.5rem; }
+      .more li { padding: 1.5rem 0 1.6rem; border-top: 1px solid var(--line); }
+      .more h3 { font-size: 1.25rem; display: flex; align-items: center; gap: .55rem; }
+      .more h3::before { content: ""; flex: none; width: .7rem; height: .7rem; border-radius: 2px; background: var(--c); }
+      .more li p { color: var(--ink-2); margin: .55rem 0 0; }
+      .more .stack { font-size: .88rem; }
+
       /* login request */
       .ask { margin-top: clamp(3rem, 7vw, 4.5rem); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 2rem 4rem; align-items: start; }
       .ask h2, .day h2 { font-size: clamp(1.6rem, 3.4vw, 2.1rem); font-weight: 800; letter-spacing: -0.03em; }
@@ -245,6 +256,49 @@
             </div>
         </article>
     </div>
+
+    <section class="more" id="more">
+        <h2>More things I have built</h2>
+        <p class="more-intro">No public demo for these yet. Ask and I'll walk you through any of them.</p>
+        <ul>
+            <li style="--c:var(--dev)">
+                <h3>Code change impact map</h3>
+                <p>Point it at a code repository and describe a change in plain words. It lists what the change would touch, how serious each hit is and why, on a graph you can click through.</p>
+                <p>It learns from the commit history: files that changed together before tend to change together again. Built for a hackathon.</p>
+                <p class="stack"><b>Built with</b> Python, FastAPI, scikit-learn, NetworkX, GPT-4o, React, TypeScript, Cytoscape.js, Docker.</p>
+            </li>
+            <li style="--c:var(--ml)">
+                <h3>Search that finds the right guide</h3>
+                <p>Describe a problem the way a user would and get the help document that solves it, tagged as something they can do themselves or something IT has to do.</p>
+                <p>It also shows which common problems have no guide at all. Everything runs on one local GPU, so no document leaves the building.</p>
+                <p class="stack"><b>Built with</b> Python, PyTorch, sentence-transformers, a cross-encoder reranker, SQLite full-text search.</p>
+            </li>
+            <li style="--c:var(--genai)">
+                <h3>A coding team that works overnight</h3>
+                <p>One AI agent plans, reviews and ships while up to eight others write features side by side, each in its own copy of the project.</p>
+                <p>No change gets through on trust: tests run again independently and a different model reviews the diff. It restarts itself after crashes and usage limits.</p>
+                <p class="stack"><b>Built with</b> Claude Code, Cursor CLI, Bash, Python, Docker, Git worktrees, systemd, Playwright.</p>
+            </li>
+            <li style="--c:var(--rpa)">
+                <h3>Wi-Fi camera with nothing to code</h3>
+                <p>Turns a small ESP32 camera board into a network camera: live video in the browser, photos, recording, and Wi-Fi setup from your phone.</p>
+                <p>Video first ran at 1 to 5 pictures a second. I measured the link, found the camera clock was disturbing the Wi-Fi, and got it to 10 to 15.</p>
+                <p class="stack"><b>Built with</b> C++, Arduino, JavaScript, Python. Free, MIT license.</p>
+            </li>
+            <li style="--c:var(--ent)">
+                <h3>Tap-a-muscle workout app</h3>
+                <p>Tap a muscle on a body map to see exercises for it, build a routine and log your sets. 873 exercises, and it works with no internet.</p>
+                <p>One codebase for Android, iOS and the web, with your data kept on your own device.</p>
+                <p class="stack"><b>Built with</b> React Native, Expo, TypeScript, SQLite, Zustand, Jest.</p>
+            </li>
+            <li style="--c:var(--prac)">
+                <h3>PDF tamper check</h3>
+                <p>Give it an original PDF and a suspect copy and it reports the signs of editing: changed bytes, dates, fonts, text and pixels.</p>
+                <p>If the file still holds an earlier version of itself, it recovers that too.</p>
+                <p class="stack"><b>Built with</b> Python, PyMuPDF, Pillow.</p>
+            </li>
+        </ul>
+    </section>
 
     <section class="ask" id="login">
         <div>
