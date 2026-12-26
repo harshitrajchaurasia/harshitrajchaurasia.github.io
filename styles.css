@@ -572,6 +572,9 @@ html:not(.js) .proj-tools { display: none; }
 .app-strip img { display: block; width: 100%; height: auto; margin-bottom: .5rem; border: 1px solid var(--line); border-radius: 12px; transition: transform .25s var(--ease), box-shadow .25s; }
 .app-strip a:hover img { transform: translateY(-3px); box-shadow: 0 14px 26px -18px var(--ink); }
 .app-strip a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.app-strip .app-name { display: flex; align-items: center; gap: .5rem; }
+.app-strip img.app-ico { flex: none; width: 1.4rem; height: 1.4rem; margin: 0; border: 0; border-radius: 0; transition: none; }
+.app-strip a:hover img.app-ico { transform: none; box-shadow: none; }
 @media (max-width: 480px) { .app-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* ---------- PAGE-TO-PAGE ---------- */
