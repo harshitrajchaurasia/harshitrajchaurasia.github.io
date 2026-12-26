@@ -254,14 +254,14 @@
                 <p class="access">Open to everyone<small>runs in your browser, no API calls</small></p>
             </div>
             <div class="story">
-                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><a href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener">SP621E LED Sync</a></h2>
+                <h2><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><a href="https://led-sync.saakura.dev/" target="_blank" rel="noopener">SP621E LED Sync</a></h2>
                 <p class="line">A free controller for the Bluetooth LED strip behind my monitor, with screen sync and music sync.</p>
-                <a class="shot" href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/sp621e-led-sync.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
+                <a class="shot" href="https://led-sync.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/sp621e-led-sync.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></a>
                 <p>I worked out its Bluetooth commands and wrote my own app for it. Screen sync picks the main color on screen the way commercial ambient-light apps do, skipping black bars and small specks of UI. Music sync tracks the beat of whatever the computer is playing: it pulses on the beat, changes color on each bar and flashes on drops. It's a desktop app for Windows, macOS and Linux, and a web page that talks to the strip straight from Chrome or Edge with nothing to install.</p>
                 <p class="note"><b>The part I care about:</b> the first version lagged seconds behind the music. It sent about 60 colors a second, and Windows only got 9 a second through to the strip, so the rest queued up. I measured the link, asked Windows for a faster connection (about 46 a second), and now the app paces its writes and always sends the newest color next.</p>
                 <p class="stack"><b>Built with</b> Python, NumPy, bleak, tkinter, JavaScript, Web Bluetooth, Web Audio, GitHub Actions. Tested on Windows 11 with a real strip; macOS and Linux builds pass CI. Open source.</p>
                 <div class="go">
-                    <a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/sp621e-led-sync/" target="_blank" rel="noopener">Open the web app</a>
+                    <a class="btn btn-small btn-solid" href="https://led-sync.saakura.dev/" target="_blank" rel="noopener">Open the web app</a>
                     <a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/sp621e-led-sync" target="_blank" rel="noopener">Read the code</a>
                 </div>
             </div>
@@ -273,52 +273,52 @@
         <p class="more-intro">Six smaller builds, each with a look that suits its job. Try them in your browser, and the code is free to read and use.</p>
         <ul>
             <li style="--c:var(--dev)">
-                <a class="shot" href="https://harshitrajchaurasia.github.io/change-impact-map/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/change-impact-map.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+                <a class="shot" href="https://change-impact-map.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/change-impact-map.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>Code change impact map</h3>
                 <p>Describe a code change in plain words. It lists the files you would end up touching, how serious each one is and why, and draws the route on a metro-style map you can click through.</p>
                 <p>It learns from the project's own history: files that changed together before tend to change together again. The demo knows Flask, a well-known open source project.</p>
                 <p class="stack"><b>Built with</b> Python, Git history, JavaScript, Cytoscape.js.</p>
-                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/change-impact-map/" target="_blank" rel="noopener" aria-label="Try it: Code change impact map">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/change-impact-map" target="_blank" rel="noopener" aria-label="Read the code: Code change impact map">Read the code</a></div>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://change-impact-map.saakura.dev/" target="_blank" rel="noopener" aria-label="Try it: Code change impact map">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/change-impact-map" target="_blank" rel="noopener" aria-label="Read the code: Code change impact map">Read the code</a></div>
             </li>
             <li style="--c:var(--ml)">
-                <a class="shot" href="https://harshitrajchaurasia.github.io/guide-finder/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/guide-finder.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+                <a class="shot" href="https://guide-finder.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/guide-finder.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>Search that finds the right guide</h3>
                 <p>Describe a problem the way a user would and get the help guide that solves it, pulled up like a card from a drawer and marked as something they can do themselves or something IT has to do.</p>
                 <p>It searches by meaning, and says so when no guide fits. The language model runs in your browser, so nothing you type is sent anywhere.</p>
                 <p class="stack"><b>Built with</b> Sentence embeddings, Transformers.js, JavaScript, Python.</p>
-                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/guide-finder/" target="_blank" rel="noopener" aria-label="Try it: Search that finds the right guide">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/guide-finder" target="_blank" rel="noopener" aria-label="Read the code: Search that finds the right guide">Read the code</a></div>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://guide-finder.saakura.dev/" target="_blank" rel="noopener" aria-label="Try it: Search that finds the right guide">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/guide-finder" target="_blank" rel="noopener" aria-label="Read the code: Search that finds the right guide">Read the code</a></div>
             </li>
             <li style="--c:var(--genai)">
-                <a class="shot" href="https://harshitrajchaurasia.github.io/overnight-coding-team/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/overnight-coding-team.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+                <a class="shot" href="https://overnight-coding-team.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/overnight-coding-team.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>An AI factory that codes overnight</h3>
                 <p>A boss agent plans, reviews and ships while up to eight worker agents write features side by side, each in its own copy of the project.</p>
                 <p>No change gets through on trust: tests run again independently and a different model reviews the diff. It restarts itself after crashes and usage limits. The demo plays one made-up night: watch the tasks travel from the queue to the workers, the checks and the finished app. It also teaches you to build your own, with the right model behind each agent.</p>
                 <p class="stack"><b>Built with</b> Claude Code, Cursor CLI, Bash, Python, Docker, Git worktrees, systemd, Playwright.</p>
-                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/overnight-coding-team/" target="_blank" rel="noopener" aria-label="Watch a night: An AI factory that codes overnight">Watch a night</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/overnight-coding-team" target="_blank" rel="noopener" aria-label="Read the code: An AI factory that codes overnight">Read the code</a></div>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://overnight-coding-team.saakura.dev/" target="_blank" rel="noopener" aria-label="Watch a night: An AI factory that codes overnight">Watch a night</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/overnight-coding-team" target="_blank" rel="noopener" aria-label="Read the code: An AI factory that codes overnight">Read the code</a></div>
             </li>
             <li style="--c:var(--rpa)">
-                <a class="shot" href="https://harshitrajchaurasia.github.io/esp32-s3-cam-streaming/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/esp32-s3-cam-streaming.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+                <a class="shot" href="https://esp32-cam.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/esp32-s3-cam-streaming.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>Wi-Fi camera with nothing to code</h3>
                 <p>Turns a small ESP32 camera board into a network camera: live video in the browser, photos, recording, and Wi-Fi setup from your phone. You install it from the demo page, over USB.</p>
                 <p>Video first ran at 1 to 5 pictures a second. I measured the link, found the camera clock was disturbing the Wi-Fi, and got it to 10 to 15.</p>
                 <p class="stack"><b>Built with</b> C++, Arduino, JavaScript, Python.</p>
-                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/esp32-s3-cam-streaming/" target="_blank" rel="noopener" aria-label="Try the camera page: Wi-Fi camera with nothing to code">Try the camera page</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/esp32-s3-cam-streaming" target="_blank" rel="noopener" aria-label="Read the code: Wi-Fi camera with nothing to code">Read the code</a></div>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://esp32-cam.saakura.dev/" target="_blank" rel="noopener" aria-label="Try the camera page: Wi-Fi camera with nothing to code">Try the camera page</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/esp32-s3-cam-streaming" target="_blank" rel="noopener" aria-label="Read the code: Wi-Fi camera with nothing to code">Read the code</a></div>
             </li>
             <li style="--c:var(--ent)">
-                <a class="shot" href="https://harshitrajchaurasia.github.io/tap-a-muscle/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/tap-a-muscle.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+                <a class="shot" href="https://tap-a-muscle.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/tap-a-muscle.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>Tap-a-muscle workout app</h3>
                 <p>Tap a muscle on a body map to see exercises for it, build a routine and log your sets. 873 exercises, and no account needed.</p>
                 <p>One codebase for Android, iOS and the web, with your data kept on your own device.</p>
                 <p class="stack"><b>Built with</b> React Native, Expo, TypeScript, SQLite, Zustand, Jest.</p>
-                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/tap-a-muscle/" target="_blank" rel="noopener" aria-label="Open the app: Tap-a-muscle workout app">Open the app</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/tap-a-muscle" target="_blank" rel="noopener" aria-label="Read the code: Tap-a-muscle workout app">Read the code</a></div>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://tap-a-muscle.saakura.dev/" target="_blank" rel="noopener" aria-label="Open the app: Tap-a-muscle workout app">Open the app</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/tap-a-muscle" target="_blank" rel="noopener" aria-label="Read the code: Tap-a-muscle workout app">Read the code</a></div>
             </li>
             <li style="--c:var(--prac)">
-                <a class="shot" href="https://harshitrajchaurasia.github.io/pdf-tamper-check/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/pdf-tamper-check.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+                <a class="shot" href="https://pdf-tamper-check.saakura.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/pdf-tamper-check.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>PDF tamper check</h3>
                 <p>Give it an original PDF and a suspect copy and it reports the signs of editing: changed bytes, dates, fonts, text and pixels. Slide between the two versions to see the difference.</p>
                 <p>If the file still holds an earlier version of itself, it recovers that too. The files stay in your browser.</p>
                 <p class="stack"><b>Built with</b> Python, PyMuPDF, Pillow, Pyodide.</p>
-                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/pdf-tamper-check/" target="_blank" rel="noopener" aria-label="Try it: PDF tamper check">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/pdf-tamper-check" target="_blank" rel="noopener" aria-label="Read the code: PDF tamper check">Read the code</a></div>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://pdf-tamper-check.saakura.dev/" target="_blank" rel="noopener" aria-label="Try it: PDF tamper check">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/pdf-tamper-check" target="_blank" rel="noopener" aria-label="Read the code: PDF tamper check">Read the code</a></div>
             </li>
         </ul>
     </section>
