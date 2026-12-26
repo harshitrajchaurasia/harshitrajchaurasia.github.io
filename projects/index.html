@@ -259,43 +259,49 @@
 
     <section class="more" id="more">
         <h2>More things I have built</h2>
-        <p class="more-intro">No public demo for these yet. Ask and I'll walk you through any of them.</p>
+        <p class="more-intro">Each one has a demo you can try in your browser, and the code is free to read and use.</p>
         <ul>
             <li style="--c:var(--dev)">
                 <h3>Code change impact map</h3>
-                <p>Point it at a code repository and describe a change in plain words. It lists what the change would touch, how serious each hit is and why, on a graph you can click through.</p>
-                <p>It learns from the commit history: files that changed together before tend to change together again. Built for a hackathon.</p>
-                <p class="stack"><b>Built with</b> Python, FastAPI, scikit-learn, NetworkX, GPT-4o, React, TypeScript, Cytoscape.js, Docker.</p>
+                <p>Describe a code change in plain words. It lists the files you would end up touching, how serious each one is and why, on a graph you can click through.</p>
+                <p>It learns from the project's own history: files that changed together before tend to change together again. The demo knows Flask, a well-known open source project.</p>
+                <p class="stack"><b>Built with</b> Python, Git history, JavaScript, Cytoscape.js.</p>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/change-impact-map/" target="_blank" rel="noopener" aria-label="Try it: Code change impact map">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/change-impact-map" target="_blank" rel="noopener" aria-label="Read the code: Code change impact map">Read the code</a></div>
             </li>
             <li style="--c:var(--ml)">
                 <h3>Search that finds the right guide</h3>
-                <p>Describe a problem the way a user would and get the help document that solves it, tagged as something they can do themselves or something IT has to do.</p>
-                <p>It also shows which common problems have no guide at all. Everything runs on one local GPU, so no document leaves the building.</p>
-                <p class="stack"><b>Built with</b> Python, PyTorch, sentence-transformers, a cross-encoder reranker, SQLite full-text search.</p>
+                <p>Describe a problem the way a user would and get the help guide that solves it, tagged as something they can do themselves or something IT has to do.</p>
+                <p>It searches by meaning, and says so when no guide fits. The language model runs in your browser, so nothing you type is sent anywhere.</p>
+                <p class="stack"><b>Built with</b> Sentence embeddings, Transformers.js, JavaScript, Python.</p>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/guide-finder/" target="_blank" rel="noopener" aria-label="Try it: Search that finds the right guide">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/guide-finder" target="_blank" rel="noopener" aria-label="Read the code: Search that finds the right guide">Read the code</a></div>
             </li>
             <li style="--c:var(--genai)">
                 <h3>A coding team that works overnight</h3>
                 <p>One AI agent plans, reviews and ships while up to eight others write features side by side, each in its own copy of the project.</p>
                 <p>No change gets through on trust: tests run again independently and a different model reviews the diff. It restarts itself after crashes and usage limits.</p>
                 <p class="stack"><b>Built with</b> Claude Code, Cursor CLI, Bash, Python, Docker, Git worktrees, systemd, Playwright.</p>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/overnight-coding-team/" target="_blank" rel="noopener" aria-label="Watch a night: A coding team that works overnight">Watch a night</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/overnight-coding-team" target="_blank" rel="noopener" aria-label="Read the code: A coding team that works overnight">Read the code</a></div>
             </li>
             <li style="--c:var(--rpa)">
                 <h3>Wi-Fi camera with nothing to code</h3>
                 <p>Turns a small ESP32 camera board into a network camera: live video in the browser, photos, recording, and Wi-Fi setup from your phone.</p>
                 <p>Video first ran at 1 to 5 pictures a second. I measured the link, found the camera clock was disturbing the Wi-Fi, and got it to 10 to 15.</p>
-                <p class="stack"><b>Built with</b> C++, Arduino, JavaScript, Python. Free, MIT license.</p>
+                <p class="stack"><b>Built with</b> C++, Arduino, JavaScript, Python.</p>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/esp32-s3-cam-streaming/" target="_blank" rel="noopener" aria-label="Try the camera page: Wi-Fi camera with nothing to code">Try the camera page</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/esp32-s3-cam-streaming" target="_blank" rel="noopener" aria-label="Read the code: Wi-Fi camera with nothing to code">Read the code</a></div>
             </li>
             <li style="--c:var(--ent)">
                 <h3>Tap-a-muscle workout app</h3>
-                <p>Tap a muscle on a body map to see exercises for it, build a routine and log your sets. 873 exercises, and it works with no internet.</p>
+                <p>Tap a muscle on a body map to see exercises for it, build a routine and log your sets. 873 exercises, and no account needed.</p>
                 <p>One codebase for Android, iOS and the web, with your data kept on your own device.</p>
                 <p class="stack"><b>Built with</b> React Native, Expo, TypeScript, SQLite, Zustand, Jest.</p>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/tap-a-muscle/" target="_blank" rel="noopener" aria-label="Open the app: Tap-a-muscle workout app">Open the app</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/tap-a-muscle" target="_blank" rel="noopener" aria-label="Read the code: Tap-a-muscle workout app">Read the code</a></div>
             </li>
             <li style="--c:var(--prac)">
                 <h3>PDF tamper check</h3>
                 <p>Give it an original PDF and a suspect copy and it reports the signs of editing: changed bytes, dates, fonts, text and pixels.</p>
-                <p>If the file still holds an earlier version of itself, it recovers that too.</p>
-                <p class="stack"><b>Built with</b> Python, PyMuPDF, Pillow.</p>
+                <p>If the file still holds an earlier version of itself, it recovers that too. The files stay in your browser.</p>
+                <p class="stack"><b>Built with</b> Python, PyMuPDF, Pillow, Pyodide.</p>
+                <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/pdf-tamper-check/" target="_blank" rel="noopener" aria-label="Try it: PDF tamper check">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/pdf-tamper-check" target="_blank" rel="noopener" aria-label="Read the code: PDF tamper check">Read the code</a></div>
             </li>
         </ul>
     </section>
