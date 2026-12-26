@@ -66,12 +66,15 @@
       .go .btn-line { border-color: color-mix(in srgb, var(--c) 55%, var(--line)); }
       .go .btn-line:hover { background: var(--c); border-color: var(--c); color: var(--bg); }
 
-      /* smaller builds without a public demo */
+      /* smaller builds: a picture of each demo, then the story */
       .more { margin-top: clamp(3rem, 7vw, 4.5rem); }
       .more h2 { font-size: clamp(1.6rem, 3.4vw, 2.1rem); font-weight: 800; letter-spacing: -0.03em; }
       .more-intro { color: var(--ink-2); margin: .6rem 0 0; }
       .more ul { list-style: none; margin: 1.6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 0 3.5rem; }
-      .more li { padding: 1.5rem 0 1.6rem; border-top: 1px solid var(--line); }
+      .more li { padding: 1.6rem 0 2rem; }
+      .shot { display: block; overflow: hidden; margin-bottom: 1.2rem; border-radius: 16px; border: 1px solid var(--line); transition: transform .25s var(--ease), box-shadow .25s, border-color .2s; }
+      .shot img { display: block; width: 100%; height: auto; }
+      .shot:hover { transform: translateY(-4px); border-color: var(--c); box-shadow: 0 24px 40px -26px var(--c); }
       .more h3 { font-size: 1.25rem; display: flex; align-items: center; gap: .55rem; }
       .more h3::before { content: ""; flex: none; width: .7rem; height: .7rem; border-radius: 2px; background: var(--c); }
       .more li p { color: var(--ink-2); margin: .55rem 0 0; }
@@ -259,37 +262,42 @@
 
     <section class="more" id="more">
         <h2>More things I have built</h2>
-        <p class="more-intro">Each one has a demo you can try in your browser, and the code is free to read and use.</p>
+        <p class="more-intro">Six smaller builds, each with a look that suits its job. Try them in your browser, and the code is free to read and use.</p>
         <ul>
             <li style="--c:var(--dev)">
+                <a class="shot" href="https://harshitrajchaurasia.github.io/change-impact-map/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/change-impact-map.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>Code change impact map</h3>
-                <p>Describe a code change in plain words. It lists the files you would end up touching, how serious each one is and why, on a graph you can click through.</p>
+                <p>Describe a code change in plain words. It lists the files you would end up touching, how serious each one is and why, and draws the route on a metro-style map you can click through.</p>
                 <p>It learns from the project's own history: files that changed together before tend to change together again. The demo knows Flask, a well-known open source project.</p>
                 <p class="stack"><b>Built with</b> Python, Git history, JavaScript, Cytoscape.js.</p>
                 <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/change-impact-map/" target="_blank" rel="noopener" aria-label="Try it: Code change impact map">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/change-impact-map" target="_blank" rel="noopener" aria-label="Read the code: Code change impact map">Read the code</a></div>
             </li>
             <li style="--c:var(--ml)">
+                <a class="shot" href="https://harshitrajchaurasia.github.io/guide-finder/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/guide-finder.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>Search that finds the right guide</h3>
-                <p>Describe a problem the way a user would and get the help guide that solves it, tagged as something they can do themselves or something IT has to do.</p>
+                <p>Describe a problem the way a user would and get the help guide that solves it, pulled up like a card from a drawer and marked as something they can do themselves or something IT has to do.</p>
                 <p>It searches by meaning, and says so when no guide fits. The language model runs in your browser, so nothing you type is sent anywhere.</p>
                 <p class="stack"><b>Built with</b> Sentence embeddings, Transformers.js, JavaScript, Python.</p>
                 <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/guide-finder/" target="_blank" rel="noopener" aria-label="Try it: Search that finds the right guide">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/guide-finder" target="_blank" rel="noopener" aria-label="Read the code: Search that finds the right guide">Read the code</a></div>
             </li>
             <li style="--c:var(--genai)">
+                <a class="shot" href="https://harshitrajchaurasia.github.io/overnight-coding-team/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/overnight-coding-team.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>A coding team that works overnight</h3>
                 <p>One AI agent plans, reviews and ships while up to eight others write features side by side, each in its own copy of the project.</p>
-                <p>No change gets through on trust: tests run again independently and a different model reviews the diff. It restarts itself after crashes and usage limits.</p>
+                <p>No change gets through on trust: tests run again independently and a different model reviews the diff. It restarts itself after crashes and usage limits. The demo plays one made-up night: every lit window is a task.</p>
                 <p class="stack"><b>Built with</b> Claude Code, Cursor CLI, Bash, Python, Docker, Git worktrees, systemd, Playwright.</p>
                 <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/overnight-coding-team/" target="_blank" rel="noopener" aria-label="Watch a night: A coding team that works overnight">Watch a night</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/overnight-coding-team" target="_blank" rel="noopener" aria-label="Read the code: A coding team that works overnight">Read the code</a></div>
             </li>
             <li style="--c:var(--rpa)">
+                <a class="shot" href="https://harshitrajchaurasia.github.io/esp32-s3-cam-streaming/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/esp32-s3-cam-streaming.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>Wi-Fi camera with nothing to code</h3>
-                <p>Turns a small ESP32 camera board into a network camera: live video in the browser, photos, recording, and Wi-Fi setup from your phone.</p>
+                <p>Turns a small ESP32 camera board into a network camera: live video in the browser, photos, recording, and Wi-Fi setup from your phone. You install it from the demo page, over USB.</p>
                 <p>Video first ran at 1 to 5 pictures a second. I measured the link, found the camera clock was disturbing the Wi-Fi, and got it to 10 to 15.</p>
                 <p class="stack"><b>Built with</b> C++, Arduino, JavaScript, Python.</p>
                 <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/esp32-s3-cam-streaming/" target="_blank" rel="noopener" aria-label="Try the camera page: Wi-Fi camera with nothing to code">Try the camera page</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/esp32-s3-cam-streaming" target="_blank" rel="noopener" aria-label="Read the code: Wi-Fi camera with nothing to code">Read the code</a></div>
             </li>
             <li style="--c:var(--ent)">
+                <a class="shot" href="https://harshitrajchaurasia.github.io/tap-a-muscle/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/tap-a-muscle.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>Tap-a-muscle workout app</h3>
                 <p>Tap a muscle on a body map to see exercises for it, build a routine and log your sets. 873 exercises, and no account needed.</p>
                 <p>One codebase for Android, iOS and the web, with your data kept on your own device.</p>
@@ -297,8 +305,9 @@
                 <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/tap-a-muscle/" target="_blank" rel="noopener" aria-label="Open the app: Tap-a-muscle workout app">Open the app</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/tap-a-muscle" target="_blank" rel="noopener" aria-label="Read the code: Tap-a-muscle workout app">Read the code</a></div>
             </li>
             <li style="--c:var(--prac)">
+                <a class="shot" href="https://harshitrajchaurasia.github.io/pdf-tamper-check/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/apps/pdf-tamper-check.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
                 <h3>PDF tamper check</h3>
-                <p>Give it an original PDF and a suspect copy and it reports the signs of editing: changed bytes, dates, fonts, text and pixels.</p>
+                <p>Give it an original PDF and a suspect copy and it reports the signs of editing: changed bytes, dates, fonts, text and pixels. Slide between the two versions to see the difference.</p>
                 <p>If the file still holds an earlier version of itself, it recovers that too. The files stay in your browser.</p>
                 <p class="stack"><b>Built with</b> Python, PyMuPDF, Pillow, Pyodide.</p>
                 <div class="go"><a class="btn btn-small btn-solid" href="https://harshitrajchaurasia.github.io/pdf-tamper-check/" target="_blank" rel="noopener" aria-label="Try it: PDF tamper check">Try it</a><a class="btn btn-small btn-line" href="https://github.com/harshitrajchaurasia/pdf-tamper-check" target="_blank" rel="noopener" aria-label="Read the code: PDF tamper check">Read the code</a></div>
