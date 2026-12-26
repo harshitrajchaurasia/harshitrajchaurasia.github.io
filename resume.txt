@@ -3,7 +3,7 @@ harshit1chaurasia@outlook.com
 linkedin.com/in/harshit-raj-chaurasia · harshitrajchaurasia.github.io
 PROFESSIONAL SUMMARY
 Senior RPA Developer & ML Engineer with 5+ years at TCS building enterprise RPA, Machine Learning, GenAI and Agentic AI solutions
-on UiPath, Power Automate & GCP. Architected a ticket ML Classifier processing 160K+ monthly tickets at 97% accuracy and a
+on UiPath, Power Automate & GCP. Architected a ticket ML Classifier processing 160K+ monthly tickets at ~96% top-level accuracy and a
 copyrighted UiPath RPA platform with 40+ automations processing 30,000+ monthly transactions at 98% SLA compliance. Led a team
 of junior developers on development, framework design and code reviews.
 TECHNICAL SKILLS
@@ -22,7 +22,7 @@ TATA CONSULTANCY SERVICES (TCS) · Senior RPA Developer & ML Engineer Lucknow, I
 production bots, 98% SLA compliance, 92% job success rate, 95% less manual effort, 1,000+ hours saved monthly.
 • ML ticket classifier (Copyright 2024): Built an NLP / Machine Learning classifier with BERT (Bi-Encoder + Cross-Encoder
 embeddings) and Scikit-Learn in Python on Google Cloud Run (Docker, Linux, Git/GitHub/GitLab CI/CD, Rundeck); classifies 160K+
-monthly tickets at 97% accuracy.
+monthly tickets at ~96% top-level accuracy.
 • Agentic AI POC: Built an Agentic AI knowledge-extraction agent over service-desk databases with UiPath Maestro, UiPath AI
 Center, Document Understanding, RAG and OpenAI GPT, proving self-healing ticket resolution.
 • Network cost forecasting: Built time series forecasting models (Python, Scikit-Learn, PySpark) with BigQuery ML
@@ -33,7 +33,7 @@ unstructured procurement PDFs into normalized inventory records, integrated with
 Flows; raised endpoint compliance from 70% to 95% across 800K+ devices.
 • Cloud Migration: Led 6-month migration of 5TB+ workloads to GCP (BigQuery, Dataflow, Dataproc) using Terraform and PySpark
 ETL pipelines orchestrated by Cloud Composer, with no major disruption.
-• Ticket Routing Automation: Built a Python, Selenium WebDriver and SQL automation routing 5,000+ daily tickets to roster-based
+• Ticket Routing Automation: Built a Python, Selenium WebDriver and SQL automation routing up to ~3,000 daily tickets to roster-based
 teams, eliminating manual assignment for 200+ engineers.
 • Office 365 License Automation: Automated license provisioning and revocation with Microsoft Graph API, PowerShell, Power
 Apps, Azure, Python, Active Directory, SharePoint and Outlook, improving utilization and governance.
